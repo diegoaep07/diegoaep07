@@ -1,14 +1,10 @@
-<div align="center">  
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=40&pause=1000&color=00A6ED&center=true&vCenter=true&width=560&height=70&lines=Hello%21+I%27m+Diego%21+%F0%9F%91%8B">  
-</div>
 
-📚 I'm a self-taught developer💻
+<h1 style="color:#3477db;">Hi, I'm Diego</h1>
+<h2 style="color:#1255b9;">Software Devloper</h2>
+<!--<p style="margin: 0 auto; max-width: max-content; border: 1px solid #3477db; color: #3477db; border-radius: 10rem; padding: 0 3rem 0 3rem">Building <a href="https://github.com/diegoaep07/taskc">Taskc</a></p>-->
 
-📌 I have a Web Site, https://diegoaep07.github.io
-
-🌱 Fun fact, I'm from Cuba🇨🇺
-
-❤️ I like JavaScript and Linux🐧
+I'm a Software Developer, learning to develop scalable tools with a focus on performance and usability.
+I try my best to create pieces of code that are easy to understand, maintain and evolve.
 
 ___
 ## 📈My Stats
@@ -24,16 +20,12 @@ ___
 
 
 <div align="center">  
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=diegoaep07&theme=github_dark" />  
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=diegoaep07&theme=github_dark" />  
-</div>
+    <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=diegoaep07&theme=github_dark" /></div>
 
 ## ℹ️More Info 
 
-<div align="center">  
-    <img src="https://img.shields.io/badge/Stack:-blue" />  
-</div>
+<img src="https://img.shields.io/badge/Languages:-blue" />  
+<img src="https://skillicons.dev/icons?i=html,css,ts,bash,sql&perline=5" />  
+<img src="https://img.shields.io/badge/Frameworks & Tools:-red" />
+<img src="https://skillicons.dev/icons?i=astro,express,nodejs,linux,git&perline=5" />
 
-<div align="center">  
-    <img src="https://skillicons.dev/icons?i=html,astro,css,js,ts,express,nodejs,bash,linux,git&perline=5" />  
-</div>
