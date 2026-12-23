@@ -1,9 +1,5 @@
 
 <h1>Hi, I'm Diego</h1>
-<p>Software Devloper</p>
-<hr/>
-<!--<p style="margin: 0 auto; max-width: max-content; border: 1px solid #3477db; color: #3477db; border-radius: 10rem; padding: 0 3rem 0 3rem">Building <a href="https://github.com/diegoaep07/taskc">Taskc</a></p>-->
-
 <p>I'm a Software Developer, learning to develop scalable tools with a focus on performance and usability.
 I try my best to create pieces of code that are easy to understand, maintain and evolve.</p>
 
