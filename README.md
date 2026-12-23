@@ -1,4 +1,3 @@
-
 <h1>Hi, I'm Diego</h1>
 <p>I'm a Software Developer, learning to develop scalable tools with a focus on performance and usability.
 I try my best to create pieces of code that are easy to understand, maintain and evolve.</p>
